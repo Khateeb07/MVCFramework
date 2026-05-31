@@ -10,7 +10,7 @@ import java.io.IOException;
 
 /**
  *
- * @author zed
+ * @author khateeb
  */
 public class RegistrationModel implements Model {
     public void businessLogic(HttpServletRequest req, HttpServletResponse res) throws ServletException, IOException {

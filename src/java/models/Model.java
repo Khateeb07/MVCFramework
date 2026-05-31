@@ -10,7 +10,7 @@ import java.io.IOException;
 
 /**
  *
- * @author zed
+ * @author khateeb
  */
 public interface Model {
     void businessLogic(HttpServletRequest req, HttpServletResponse res) throws ServletException, IOException;

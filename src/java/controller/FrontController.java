@@ -17,7 +17,7 @@ import models.Model;
 
 /**
  *
- * @author zed
+ * @author khateeb
  */
 public class FrontController extends HttpServlet {
 

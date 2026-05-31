@@ -1,7 +1,7 @@
 <%-- 
     Document   : Register
     Created on : Oct 24, 2025, 10:37:25 AM
-    Author     : zed
+    Author     : khateeb
 --%>
 
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
